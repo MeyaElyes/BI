@@ -1,0 +1,12 @@
+# Core Data Processing
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# Apache Airflow (Optional - for automated scheduling)
+# Uncomment below if using Airflow
+# apache-airflow>=2.8.0
+# apache-airflow-providers-postgres>=5.0.0
